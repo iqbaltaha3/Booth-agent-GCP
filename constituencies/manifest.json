@@ -126,6 +126,15 @@
     "product_tagline": "Booth-level electoral intelligence for Pratappur"
   },
   {
+    "slug": "saharanpur-dehat",
+    "name": "Saharanpur Dehat",
+    "seat_type": "Vidhan Sabha (Assembly)",
+    "district": "Saharanpur",
+    "state": "Uttar Pradesh",
+    "product_name": "Arjun",
+    "product_tagline": "Booth-level electoral intelligence for Saharanpur Dehat"
+  },
+  {
     "slug": "sirathu",
     "name": "Sirathu",
     "seat_type": "Vidhan Sabha (Assembly)",
